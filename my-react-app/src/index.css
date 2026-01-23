@@ -90,3 +90,31 @@ button:focus-visible {
   border: none;
   cursor: pointer;
 }
+
+.student {
+  font-family: Arial, sans-serif;
+  font-size: 2em;
+  padding: 10px;
+  border: 1px solid hsla(0, 0%, 50%, 0.8);
+}
+.student p {
+  margin: 0;
+}
+
+.welcomeMsg {
+  font-size: 2.5em;
+  background-color: greenyellow;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 0;
+}
+
+.loginPrompt {
+  font-size: 2.5em;
+  background-color: red;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 0;
+}
